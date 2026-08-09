@@ -21,6 +21,10 @@ export const metadata: Metadata = {
     "university club",
     "research and development",
     "student innovation",
+    "GRID NUST",
+    "GRID PNEC NUST",
+    "PNEC"
+
   ],
   authors: [{ name: siteConfig.name }],
   icons: {
@@ -44,15 +48,8 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
-};
-// ADDING META DATA (RABEET)
-import type { Metadata } from "next";
-
-export const metadata: Metadata = {
-  title: "GRID PNEC NUST ",
   verification: {
     google: "-czSGb1nshRhe0uEWE9my8g0xBvc1c7fIc0gfHrp_Z4",
-  
   },
 };
 
