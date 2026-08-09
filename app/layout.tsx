@@ -45,6 +45,15 @@ export const metadata: Metadata = {
     follow: true,
   },
 };
+// ADDING META DATA (RABEET)
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Your AI App Name",
+  verification: {
+    google: "-czSGb1nshRhe0uEWE9my8g0xBvc1c7fIc0gfHrp_Z4",
+  },
+};
 
 export const viewport: Viewport = {
   themeColor: [
