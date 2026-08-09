@@ -49,9 +49,10 @@ export const metadata: Metadata = {
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Your AI App Name",
+  title: "GRID PNEC NUST ",
   verification: {
     google: "-czSGb1nshRhe0uEWE9my8g0xBvc1c7fIc0gfHrp_Z4",
+  
   },
 };
 
