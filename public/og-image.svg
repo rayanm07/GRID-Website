@@ -1,0 +1,7 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0E0E17"/>
+  <circle cx="150" cy="120" r="220" fill="#6D62E8" opacity="0.3"/>
+  <circle cx="1080" cy="520" r="200" fill="#8B82F0" opacity="0.25"/>
+  <text x="80" y="330" font-family="Arial, sans-serif" font-size="88" font-weight="700" fill="#F4F2EC">G.R.I.D</text>
+  <text x="80" y="390" font-family="Arial, sans-serif" font-size="32" fill="#9A98A8">Build Beyond the Classroom.</text>
+</svg>
